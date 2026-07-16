@@ -1,8 +1,17 @@
 import React from 'react'
 
-const NoteCard = () => {
+const NoteCard = ({title,description,deleteNote,index}) => {
   return (
-    <div>NoteCard</div>
+    <div>
+        <div>
+            <h1>{title}</h1>
+            <p>{description}</p>
+
+        </div>
+
+        <button onClick={() => {deleteNote(index)}}>Delete</button>
+
+    </div>
   )
 }
 
