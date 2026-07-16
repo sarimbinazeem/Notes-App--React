@@ -9,7 +9,7 @@ const App = () => {
   return (
     <div>
       <NoteForm tasks={task} setTask={setTask}/>
-      <NoteList task={task} setTask={setTask} />
+      <NoteList tasks={task} setTask={setTask} />
       
     </div>
   )
