@@ -12,7 +12,7 @@ const App = () => {
       setTask(copyTask)
     }
   return (
-    <div>
+    <div className='min-h-screen w-full flex flex-col lg:flex-row text-[#f9f4f5] text-center'>
       <NoteForm tasks={task} setTask={setTask}/>
       <NoteList tasks={task} deleteNote={deleteNote} />
 
