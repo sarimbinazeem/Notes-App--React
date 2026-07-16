@@ -6,11 +6,16 @@ import NoteList from './components/NoteList'
 const App = () => {
     const [task, setTask] = useState([])
 
+    const deleteNote = (idx) => {
+      const copyTask = [...task]
+      copyTask.splice(idx,1)
+      setTask(copyTask)
+    }
   return (
     <div>
       <NoteForm tasks={task} setTask={setTask}/>
-      <NoteList tasks={task} setTask={setTask} />
-      
+      <NoteList tasks={task} deleteNote={deleteNote} />
+
     </div>
   )
 }

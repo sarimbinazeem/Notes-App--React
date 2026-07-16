@@ -1,7 +1,7 @@
 import React from 'react'
 import { useState } from 'react'
 
-const NoteForm = ({task,setTask}) => {
+const NoteForm = ({tasks,setTask}) => {
       const [title, setTitle] = useState("")
      const [details, setDetails] = useState("")
 
